@@ -11,9 +11,11 @@ Data dibangkitkan dengan 3 komponen variasi
 - Trend (Efek drift + AR(1))
 
 **2. Proporsi Missing Values**
+
 Digunakan 2 proporsi missing values (10% dan 30%)
 
 **3. Panjang Data Time Series**
+
 Digunakan 3 jenis panjang data (short, medium, long)
 
 ## 2. Jalankan Code untuk Imputasi dengan LI, Kalman, RF (02_impute_kalman_rf.R)
